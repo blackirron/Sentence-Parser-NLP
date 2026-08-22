@@ -1,0 +1,3 @@
+spacy
+benepar
+transformers<5
