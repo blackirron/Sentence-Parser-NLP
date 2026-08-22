@@ -1,6 +1,3 @@
-Below is a repository-ready `README.md` that documents the project as it actually exists, including the progression across versions, dependency parsing, constituency parsing, the terminal visualizer, and the transition-based parser experiment. It avoids presenting experimental pieces as production features.
-
-````markdown
 # Sentence Parser NLP
 
 A Python-based NLP project for exploring **syntactic parsing** through two complementary representations:
