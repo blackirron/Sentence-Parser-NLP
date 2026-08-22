@@ -1195,3 +1195,7 @@ Sentence Parser NLP
 
 This README is deliberately centered around the actual repository progression and current capabilities rather than turning the project into something it is not. It also documents the distinction between the pretrained parser (`parsing.py`) and the educational transition parser (`parser_transition.py`). The uploaded files support that separation: the main parser uses spaCy/Benepar and terminal visualization, while `parser_transition.py` explicitly implements `SHIFT`, `LEFT-ARC`, and `RIGHT-ARC`. :contentReference[oaicite:0]{index=0} :contentReference[oaicite:1]{index=1} :contentReference[oaicite:2]{index=2}
 ```
+
+<img width="1567" height="993" alt="image" src="https://github.com/user-attachments/assets/ab25d7b1-32c7-4669-aea5-6992e2f50f49" />
+
+<img width="1567" height="993" alt="image" src="https://github.com/user-attachments/assets/ace30834-52e4-45d0-8eb3-3217997209ad" />
